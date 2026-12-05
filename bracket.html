@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project 1: Generative design of a titanium engine bracket | Guhan Mahalingam</title>
+<meta name="description" content="Project 1 by Guhan Mahalingam: Generative design of a titanium engine bracket (Autodesk Fusion · Generative Design · Metal 3D printing).">
+<meta property="og:title" content="Generative design of a titanium engine bracket | Guhan Mahalingam">
+<meta property="og:image" content="https://static.wixstatic.com/media/80fccf_b87c2cb3623c451899672ecc2ee37b13~mv2.jpg/v1/fit/w_900,h_600,al_c,q_85,enc_auto/bracket.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@600;700&family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head>
+<body class="deckpage">
+<header class="bar"><a class="brand" href="index.html">Guhan Mahalingam</a><nav class="tabs"><a href="index.html">Home</a><a href="bracket.html" class="on">Project 1</a><a href="hip.html">Project 2</a><a href="robot.html">Project 3</a><a href="pump.html">Project 4</a><a href="index.html#contact">Contact</a></nav></header>
+<main class="deck" aria-roledescription="slideshow" aria-label="Generative design of a titanium engine bracket">
+  <div class="track">
+    <section class="slide"><div class="ptitle">Project 1 · Autodesk Fusion · Generative Design · Metal 3D printing</div>
+      <h2 class="stitle">Titanium engine bracket</h2><div class="sbody">
+      <div class="media two"><figure class="pic "><img src="https://static.wixstatic.com/media/80fccf_b87c2cb3623c451899672ecc2ee37b13~mv2.jpg/v1/fit/w_1400,h_1000,al_c,q_85,enc_auto/bracket-iso.jpg" data-full="https://static.wixstatic.com/media/80fccf_b87c2cb3623c451899672ecc2ee37b13~mv2.jpg" alt="Titanium engine bracket shaped by generative design"></figure>
+      <figure class="pic "><img src="https://static.wixstatic.com/media/80fccf_c25c549fdf3a48f7aefd440758d86f57~mv2.jpg/v1/fit/w_1400,h_1000,al_c,q_85,enc_auto/bracket-back.jpg" data-full="https://static.wixstatic.com/media/80fccf_c25c549fdf3a48f7aefd440758d86f57~mv2.jpg" alt="Rear view of the titanium bracket"></figure></div></div></section>
+    <section class="slide"><div class="ptitle">Project 1 · Autodesk Fusion · Generative Design · Metal 3D printing</div>
+      <h2 class="stitle">Why I chose this project</h2><div class="sbody"><div class="why"><div class="cols"><div><h3>Why I chose it</h3><ul><li>Engine brackets hold the engine when it is lifted, and they <b>fly with the aircraft</b>, so every gram costs fuel.</li><li>GE's 2013 open challenge used this kind of bracket: the original was machined from titanium bar and weighed <b>2 kg</b>; the best 3D-printed designs were <b>about 80% lighter</b>.</li><li>It is a clear, real test case for learning <b>generative design</b> and <b>metal 3D printing</b>, the skills I want to build my career on.</li></ul>
+      <div class="gap"><b>What is missing:</b> many lightweight designs stop at the optimised shape and never check if it can really be <b>printed and finished</b>: overhang angle, minimum wall, supports and machining stock.</div></div>
+      <div><h3>What this project shows</h3><ul><li>Generative design with <b>printing rules set from the start</b> (45° overhang, 3 mm wall).</li><li>A full route to manufacture: <b>EOS M 290 build setup</b>, supports, machining stock and an <b>ISO drawing</b>.</li><li>Result: <b>0.44 kg</b>, <b>79% lighter</b> than the first iteration, safety factor <b>3.79</b>.</li></ul></div></div>
+      <p class="src">Sources: GE / GrabCAD Jet Engine Bracket Challenge (2013); Carter et al., GE Global Research (2014).</p></div></div></section>
+    <section class="slide"><div class="ptitle">Project 1 · Autodesk Fusion · Generative Design · Metal 3D printing</div>
+      <h2 class="stitle">What and how</h2><div class="sbody">
+      <div class="cols"><div><h3>What?</h3><ul><li>Design the <b>lightest possible</b> engine lifting bracket that still carries the loads.</li><li>Make the shape <b>printable in titanium</b> without heavy supports.</li><li>Deliver a part that is <b>ready to manufacture</b>: build setup and drawing.</li></ul></div>
+      <div><h3>How?</h3><ul><li>Modelled bolt bosses, pin lugs and keep-out zones in <b>Autodesk Fusion</b>.</li><li>Ran <b>Generative Design</b> with 4 load cases, up to 35 kN and 500 N·m torsion.</li><li>Set <b>additive constraints</b>: build +Z, 45° overhang, 3 mm minimum wall.</li><li>Added machining stock, set up an <b>EOS M 290</b> build and made the <b>ISO drawing</b>.</li></ul></div></div></div></section>
+    <section class="slide"><div class="ptitle">Project 1 · Autodesk Fusion · Generative Design · Metal 3D printing</div>
+      <h2 class="stitle">Result 1 · Problem setup</h2><div class="sbody">
+      <div class="split"><figure class="pic "><img src="https://static.wixstatic.com/media/80fccf_5816b8e126fa437683a244172c827e9e~mv2.jpg/v1/fit/w_1400,h_1000,al_c,q_85,enc_auto/setup.jpg" data-full="https://static.wixstatic.com/media/80fccf_5816b8e126fa437683a244172c827e9e~mv2.jpg" alt="Generative design setup with preserve and obstacle geometry"></figure>
+      <div><ul><li><b style="color:#2e9a3e">Green</b>: preserve geometry, the 4 bolt bosses and 2 pin lugs that must stay.</li><li><b style="color:#b3262c">Red</b>: obstacles, space kept free for bolts, tools, the pin and the mating clevis.</li><li>Fixed at the 4 bolt faces, loaded through the pin in <b>4 load cases</b>.</li><li>Goal: <b>minimum mass</b> with a <b>safety factor of 2</b>.</li></ul></div></div></div></section>
+    <section class="slide"><div class="ptitle">Project 1 · Autodesk Fusion · Generative Design · Metal 3D printing</div>
+      <h2 class="stitle">Result 2 · Generative design simulation</h2><div class="sbody">
+      <div class="media three">
+        <div><figure class="pic "><img src="https://static.wixstatic.com/media/80fccf_bbb7b95322f4432294c37c68a46050aa~mv2.jpg/v1/fit/w_1400,h_1000,al_c,q_85,enc_auto/iter01.jpg" data-full="https://static.wixstatic.com/media/80fccf_bbb7b95322f4432294c37c68a46050aa~mv2.jpg" alt="Iteration 1, stress colours"></figure><div class="cap"><b>2.14 kg</b>Iteration 1</div></div>
+        <div><figure class="pic "><img src="https://static.wixstatic.com/media/80fccf_d84eafcfb8ba450c9582077907b7d23b~mv2.jpg/v1/fit/w_1400,h_1000,al_c,q_85,enc_auto/iter07.jpg" data-full="https://static.wixstatic.com/media/80fccf_d84eafcfb8ba450c9582077907b7d23b~mv2.jpg" alt="Iteration 7, stress colours"></figure><div class="cap"><b>0.98 kg</b>Iteration 7</div></div>
+        <div><figure class="pic "><img src="https://static.wixstatic.com/media/80fccf_2d4906468b3147aeabb3267f13cd5d08~mv2.jpg/v1/fit/w_1400,h_1000,al_c,q_85,enc_auto/final-stress.jpg" data-full="https://static.wixstatic.com/media/80fccf_2d4906468b3147aeabb3267f13cd5d08~mv2.jpg" alt="Final result, stress colours"></figure><div class="cap"><b>0.44 kg</b>Iteration 19 (final)</div></div></div>
+      <p class="note">Stress colours: <b style="color:#1f7fc4">blue</b> low, <b style="color:#2e9a3e">green</b> ideal, <b style="color:#c0392b">red</b> high. The solver removed material where stress was low: <b>79% lighter</b> than iteration 1, maximum von Mises stress <b>233 MPa</b>, minimum safety factor <b>3.79</b>.</p></div></section>
+    <section class="slide"><div class="ptitle">Project 1 · Autodesk Fusion · Generative Design · Metal 3D printing</div>
+      <h2 class="stitle">Result 3 · Metal 3D printing setup</h2><div class="sbody">
+      <div class="media two"><figure class="pic "><img src="https://static.wixstatic.com/media/80fccf_a687e3f43ca04a48a402e167623a13cf~mv2.jpg/v1/fit/w_1400,h_1000,al_c,q_85,enc_auto/print-supports.jpg" data-full="https://static.wixstatic.com/media/80fccf_a687e3f43ca04a48a402e167623a13cf~mv2.jpg" alt="Bracket on the EOS M 290 build plate with blue supports"></figure>
+      <figure class="pic "><img src="https://static.wixstatic.com/media/80fccf_479450aa5cd846d387c3360589231de7~mv2.jpg/v1/fit/w_1400,h_1000,al_c,q_85,enc_auto/print-side.jpg" data-full="https://static.wixstatic.com/media/80fccf_479450aa5cd846d387c3360589231de7~mv2.jpg" alt="Side view of the bracket and supports on the build plate"></figure></div>
+      <p class="note">Build prepared for an <b>EOS M 290</b>, Ti64 at <b>30 µm layers</b>. The <b style="color:#3b3fb5">blue lattice</b> is the 45° support; it is removed after stress relief and HIP, and the bolt seats, holes and pin bores are machined to size.</p></div></section>
+    <section class="slide"><div class="ptitle">Project 1 · Autodesk Fusion · Generative Design · Metal 3D printing</div>
+      <h2 class="stitle">Key results</h2><div class="sbody"><div class="facts"><div><span>Material</span><strong>Ti-6Al-4V</strong></div><div><span>Final mass</span><strong>0.44 kg</strong></div><div><span>Min safety factor</span><strong>3.79</strong></div><div><span>Lighter than iteration 1</span><strong>79%</strong></div></div><div class="end"><a href="hip.html">Next: Project 2 →</a><a href="index.html">All projects</a><a href="index.html#contact">Contact me</a></div></div></section>
+  </div>
+  <button class="arrow prev" aria-label="Previous slide">‹</button>
+  <button class="arrow next" aria-label="Next slide">›</button>
+  <div class="foot"><div class="dots"></div><span class="count"></span></div>
+</main>
+<div class="lb" id="lb"><img alt=""></div>
+<script src="deck.js"></script>
+</body></html>

@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Project 3: 5-axis pick-and-place robot: FK and IK | Guhan Mahalingam</title>
-<meta name="description" content="Project 3 by Guhan Mahalingam: 5-axis pick-and-place robot: FK and IK (Autodesk Fusion · MATLAB · Simulink).">
+<title>Project 4: 5-axis pick-and-place robot: FK and IK | Guhan Mahalingam</title>
+<meta name="description" content="Project 4 by Guhan Mahalingam: 5-axis pick-and-place robot: FK and IK (Autodesk Fusion · MATLAB · Simulink).">
 <meta property="og:title" content="5-axis pick-and-place robot: FK and IK | Guhan Mahalingam">
 <meta property="og:image" content="https://static.wixstatic.com/media/80fccf_283ebc702df84a69ae5cae93645009eb~mv2.jpg/v1/fit/w_900,h_600,al_c,q_85,enc_auto/robot.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -9,46 +9,46 @@
 <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@600;700&family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css"></head>
 <body class="deckpage">
-<header class="bar"><a class="brand" href="index.html">Guhan Mahalingam</a><nav class="tabs"><a href="index.html">Home</a><a href="bracket.html">Project 1</a><a href="hip.html">Project 2</a><a href="robot.html" class="on">Project 3</a><a href="pump.html">Project 4</a><a href="index.html#contact">Contact</a></nav></header>
+<header class="bar"><a class="brand" href="index.html">Guhan Mahalingam</a><nav class="tabs"><a href="index.html">Home</a><a href="hx.html">Project 1</a><a href="bracket.html">Project 2</a><a href="hip.html">Project 3</a><a href="robot.html" class="on">Project 4</a><a href="pump.html">Project 5</a><a href="index.html#contact">Contact</a></nav></header>
 <main class="deck" aria-roledescription="slideshow" aria-label="5-axis pick-and-place robot: FK and IK">
   <div class="track">
-    <section class="slide"><div class="ptitle">Project 3 · Autodesk Fusion · MATLAB · Simulink</div>
+    <section class="slide"><div class="ptitle">Project 4 · Autodesk Fusion · MATLAB · Simulink</div>
       <h2 class="stitle">5-axis pick-and-place robot</h2><div class="sbody">
       <div class="media two"><figure class="pic"><video src="https://video.wixstatic.com/video/80fccf_cb740200536a4cf29b8bd62602a8e55d/file" autoplay muted loop playsinline controls preload="metadata" aria-label="The arm picking the red part from the conveyor and placing it on the tray"></video></figure>
       <figure class="pic "><img src="https://static.wixstatic.com/media/80fccf_283ebc702df84a69ae5cae93645009eb~mv2.jpg/v1/fit/w_1400,h_1000,al_c,q_85,enc_auto/robot-path.jpg" data-full="https://static.wixstatic.com/media/80fccf_283ebc702df84a69ae5cae93645009eb~mv2.jpg" alt="Arm with its gripper path from the conveyor to the tray"></figure></div></div></section>
-    <section class="slide"><div class="ptitle">Project 3 · Autodesk Fusion · MATLAB · Simulink</div>
+    <section class="slide"><div class="ptitle">Project 4 · Autodesk Fusion · MATLAB · Simulink</div>
       <h2 class="stitle">Why I chose this project</h2><div class="sbody"><div class="why"><div class="cols"><div><h3>Why I chose it</h3><ul><li>Factories are automating fast: India installed about <b>10,500 industrial robots in 2025</b>, up 15%, sixth in the world.</li><li><b>Pick-and-place</b> is the most common robot job, and every move depends on <b>inverse kinematics</b>: which joint angles put the gripper where it must go.</li><li>I wanted to understand the <b>maths behind the robot</b>, not just use it, and to link mechanical design with control.</li></ul>
       <div class="gap"><b>What is missing:</b> many projects use numerical IK as a black box: it is iterative, slower, can fail to find an answer, and its results are rarely checked.</div></div>
       <div><h3>What this project shows</h3><ul><li>An <b>exact closed-form IK</b>: error <b>3 × 10⁻¹⁶ m</b> over 5,000 random poses.</li><li><b>Smooth quintic motion</b>: zero speed and acceleration at every pick and place.</li><li>Checked three ways: <b>Simulink</b> model, <b>Robotics System Toolbox</b>, and the <b>real Fusion model</b> in the video.</li></ul></div></div>
       <p class="src">Sources: International Federation of Robotics, World Robotics 2026 report.</p></div></div></section>
-    <section class="slide"><div class="ptitle">Project 3 · Autodesk Fusion · MATLAB · Simulink</div>
+    <section class="slide"><div class="ptitle">Project 4 · Autodesk Fusion · MATLAB · Simulink</div>
       <h2 class="stitle">What and how</h2><div class="sbody">
       <div class="cols"><div><h3>What?</h3><ul><li>Move parts from a <b>conveyor to a tray</b> with a <b>5-axis robot arm</b>.</li><li>Find the joint angles for any gripper position: <b>inverse kinematics</b>.</li><li>Plan a <b>smooth, timed cycle</b> and prove the maths is correct.</li></ul></div>
       <div><h3>How?</h3><ul><li>Designed the arm and its <b>5 revolute joints</b> in <b>Autodesk Fusion</b>.</li><li>Wrote the <b>Denavit-Hartenberg</b> model, <b>forward kinematics</b> and a <b>closed-form IK</b> in <b>MATLAB</b>.</li><li>Planned the cycle with <b>quintic (5th-order) trajectories</b>: zero speed and acceleration at every stop.</li><li>Built a <b>Simulink</b> model (IK → FK → error) and checked it against the <b>Robotics System Toolbox</b>.</li><li>Drove the real Fusion joints with the planned angles to make the <b>pick-and-place video</b>.</li></ul></div></div></div></section>
-    <section class="slide"><div class="ptitle">Project 3 · Autodesk Fusion · MATLAB · Simulink</div>
+    <section class="slide"><div class="ptitle">Project 4 · Autodesk Fusion · MATLAB · Simulink</div>
       <h2 class="stitle">Result 1 · Robot design in Fusion</h2><div class="sbody">
       <div class="media three">
         <div><figure class="pic "><img src="https://static.wixstatic.com/media/80fccf_da28543f18b340a2bca5a5d85938dbee~mv2.jpg/v1/fit/w_1400,h_1000,al_c,q_85,enc_auto/robot-home.jpg" data-full="https://static.wixstatic.com/media/80fccf_da28543f18b340a2bca5a5d85938dbee~mv2.jpg" alt="Arm in its home pose"></figure><div class="cap"><b>Home</b>Folded upright</div></div>
         <div><figure class="pic "><img src="https://static.wixstatic.com/media/80fccf_799c1425035348b3acf6b223ef851fc6~mv2.jpg/v1/fit/w_1400,h_1000,al_c,q_85,enc_auto/robot-pick.jpg" data-full="https://static.wixstatic.com/media/80fccf_799c1425035348b3acf6b223ef851fc6~mv2.jpg" alt="Arm reaching down, gripper pointing at the floor"></figure><div class="cap"><b>Pick</b>Tool pointing down</div></div>
         <div><figure class="pic "><img src="https://static.wixstatic.com/media/80fccf_6033c6b4257b498d83d21d1fec5745d7~mv2.jpg/v1/fit/w_1400,h_1000,al_c,q_85,enc_auto/robot-reach.jpg" data-full="https://static.wixstatic.com/media/80fccf_6033c6b4257b498d83d21d1fec5745d7~mv2.jpg" alt="Arm seen from the front"></figure><div class="cap"><b>Front</b>Compact base</div></div></div>
       <p class="note">Joints: <b style="color:#1f77b4">J1</b> base turn, <b style="color:#d95319">J2</b> shoulder, <b style="color:#c9a20c">J3</b> elbow, <b style="color:#7e2f8e">J4</b> wrist pitch, <b style="color:#2e9a3e">J5</b> wrist roll. Links: base 120 mm, upper arm 200 mm, forearm 180 mm, wrist to tip 95 mm. Fusion and MATLAB both put the tip at <b>(316.6, 182.8, 315.2) mm</b> for the test pose 30°, 60°, −45°, −30°, 0°.</p></div></section>
-    <section class="slide"><div class="ptitle">Project 3 · Autodesk Fusion · MATLAB · Simulink</div>
+    <section class="slide"><div class="ptitle">Project 4 · Autodesk Fusion · MATLAB · Simulink</div>
       <h2 class="stitle">Result 2 · Workspace and IK accuracy</h2><div class="sbody">
       <div class="media two"><figure class="pic "><img src="https://static.wixstatic.com/media/80fccf_da2577bc3c184fa8b86e0b7cdf283211~mv2.jpg/v1/fit/w_1400,h_1000,al_c,q_85,enc_auto/robot-workspace.jpg" data-full="https://static.wixstatic.com/media/80fccf_da2577bc3c184fa8b86e0b7cdf283211~mv2.jpg" alt="Reachable gripper positions coloured by distance from the shoulder"></figure>
       <figure class="pic "><img src="https://static.wixstatic.com/media/80fccf_7806fa7b2983413a9bbbcc622d1f6df6~mv2.jpg/v1/fit/w_1400,h_1000,al_c,q_85,enc_auto/robot-ik-accuracy.jpg" data-full="https://static.wixstatic.com/media/80fccf_7806fa7b2983413a9bbbcc622d1f6df6~mv2.jpg" alt="Histogram of IK position error on 5000 random poses"></figure></div>
       <p class="note"><b>Left:</b> 20,000 random joint angles through the FK show where the gripper can go; <b style="color:#1f3fbf">blue</b> close to the shoulder, <b style="color:#c0392b">red</b> at the <b>475 mm</b> maximum reach. <b>Right:</b> 5,000 random poses through the IK and back through the FK: the largest error is <b>3 × 10⁻¹⁶ m</b>, the rounding limit of the computer, so the closed-form IK is exact.</p></div></section>
-    <section class="slide"><div class="ptitle">Project 3 · Autodesk Fusion · MATLAB · Simulink</div>
+    <section class="slide"><div class="ptitle">Project 4 · Autodesk Fusion · MATLAB · Simulink</div>
       <h2 class="stitle">Result 3 · Pick-and-place trajectory</h2><div class="sbody">
       <div class="split"><figure class="pic "><img src="https://static.wixstatic.com/media/80fccf_bb3006d0c82f41d1a9681af8e115ec76~mv2.jpg/v1/fit/w_1400,h_1000,al_c,q_85,enc_auto/robot-tool-path.jpg" data-full="https://static.wixstatic.com/media/80fccf_bb3006d0c82f41d1a9681af8e115ec76~mv2.jpg" alt="Gripper path with axes, coloured by time"></figure>
       <figure class="pic "><img src="https://static.wixstatic.com/media/80fccf_2cb6f6f475a14ac9a26f286eb39290dd~mv2.jpg/v1/fit/w_1400,h_1000,al_c,q_85,enc_auto/robot-joint-trajectories.jpg" data-full="https://static.wixstatic.com/media/80fccf_2cb6f6f475a14ac9a26f286eb39290dd~mv2.jpg" alt="Joint angle, speed and acceleration over one cycle"></figure></div>
       <p class="note">From home, down onto the <b>conveyor</b>, close the gripper, lift 80 mm, swing over and set the part on the <b>tray</b> turned <b>90°</b>, then back home. Path colour is time (<b style="color:#3b1fa8">purple</b> start, <b style="color:#c9a20c">yellow</b> end). Every joint follows a <b>quintic curve</b>, so speed and acceleration start and end at zero: no jerks when picking or placing. Full cycle <b>8.33 s</b>.</p></div></section>
-    <section class="slide"><div class="ptitle">Project 3 · Autodesk Fusion · MATLAB · Simulink</div>
+    <section class="slide"><div class="ptitle">Project 4 · Autodesk Fusion · MATLAB · Simulink</div>
       <h2 class="stitle">Result 4 · Simulink model</h2><div class="sbody">
       <figure class="pic wide"><img src="https://static.wixstatic.com/media/80fccf_38bd9f610d6d46ac80255f149e9f6257~mv2.jpg/v1/fit/w_1600,h_700,al_c,q_85,enc_auto/simulink-model.jpg" data-full="https://static.wixstatic.com/media/80fccf_38bd9f610d6d46ac80255f149e9f6257~mv2.jpg" alt="Simulink block diagram: target pose, IK, FK and error check"></figure>
       <div class="split low"><figure class="pic "><img src="https://static.wixstatic.com/media/80fccf_f8a2e7f2ca1849bfa021d909d9a2f645~mv2.jpg/v1/fit/w_1400,h_1000,al_c,q_85,enc_auto/simulink-results.jpg" data-full="https://static.wixstatic.com/media/80fccf_f8a2e7f2ca1849bfa021d909d9a2f645~mv2.jpg" alt="Simulink joint angles and gripper position error"></figure>
       <div><ul><li>The target pose feeds the <b>IK block</b>; its joint angles feed the <b>FK block</b>; the result is compared with the target.</li><li>Over the full cycle (<b>834 steps</b>) the largest error is <b>2.2 × 10⁻¹⁶ m</b>: a flat line at zero.</li><li>Cross-checked with the <b>Robotics System Toolbox</b>: agrees to <b>1.2 × 10⁻¹⁶ m</b> over 500 poses; its numerical IK reaches the same position to <b>9 × 10⁻⁹ m</b>.</li></ul></div></div></div></section>
-    <section class="slide"><div class="ptitle">Project 3 · Autodesk Fusion · MATLAB · Simulink</div>
-      <h2 class="stitle">Key results</h2><div class="sbody"><div class="facts"><div><span>Axes</span><strong>5 revolute</strong></div><div><span>Reach</span><strong>475 mm</strong></div><div><span>Cycle time</span><strong>8.33 s</strong></div><div><span>IK error</span><strong>3 × 10⁻¹⁶ m</strong></div></div><div class="end"><a href="pump.html">Next: Project 4 →</a><a href="index.html">All projects</a><a href="index.html#contact">Contact me</a></div></div></section>
+    <section class="slide"><div class="ptitle">Project 4 · Autodesk Fusion · MATLAB · Simulink</div>
+      <h2 class="stitle">Key results</h2><div class="sbody"><div class="facts"><div><span>Axes</span><strong>5 revolute</strong></div><div><span>Reach</span><strong>475 mm</strong></div><div><span>Cycle time</span><strong>8.33 s</strong></div><div><span>IK error</span><strong>3 × 10⁻¹⁶ m</strong></div></div><div class="end"><a href="pump.html">Next: Project 5 →</a><a href="index.html">All projects</a><a href="index.html#contact">Contact me</a></div></div></section>
   </div>
   <button class="arrow prev" aria-label="Previous slide">‹</button>
   <button class="arrow next" aria-label="Next slide">›</button>

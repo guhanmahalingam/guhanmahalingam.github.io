@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project 1: Graded TPMS fuel–oil heat exchanger in Inconel 625 | Guhan Mahalingam</title>
+<meta name="description" content="Project 1 by Guhan Mahalingam: graded gyroid TPMS fuel–oil heat exchanger in Inconel 625, designed in nTop, sized in MATLAB, checked in Abaqus, with a 40 µm CLI build file.">
+<meta property="og:title" content="Graded TPMS fuel–oil heat exchanger | Guhan Mahalingam">
+<meta property="og:image" content="https://guhanmahalingam.github.io/hx-cutaway.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@600;700&family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head>
+<body class="deckpage">
+<header class="bar"><a class="brand" href="index.html">Guhan Mahalingam</a><nav class="tabs"><a href="index.html">Home</a><a href="hx.html" class="on">Project 1</a><a href="bracket.html">Project 2</a><a href="hip.html">Project 3</a><a href="robot.html">Project 4</a><a href="pump.html">Project 5</a><a href="index.html#contact">Contact</a></nav></header>
+<main class="deck" aria-roledescription="slideshow" aria-label="Graded TPMS fuel–oil heat exchanger">
+  <div class="track">
+    <section class="slide"><div class="ptitle">Project 1 · nTop · MATLAB · Abaqus · Metal 3D printing</div>
+      <h2 class="stitle">Graded TPMS fuel–oil heat exchanger</h2><div class="sbody">
+      <div class="media two"><figure class="pic "><img src="hx-cutaway.jpg" data-full="hx-cutaway.jpg" alt="Cutaway of the fuel-oil cooler in nTop"></figure><figure class="pic "><img src="hx-core.jpg" data-full="hx-core.jpg" alt="Graded gyroid core in nTop"></figure></div><p class="note">Metal 3D-printed fuel–oil cooler for a small aircraft engine, in <b>Inconel 625</b>. Two-fluid <b>gyroid (TPMS) core</b> with cells graded <b>6 → 3.5 → 6 mm</b> along the flow.</p></div></section>
+    <section class="slide"><div class="ptitle">Project 1 · nTop · MATLAB · Abaqus · Metal 3D printing</div>
+      <h2 class="stitle">Why I chose this project</h2><div class="sbody">
+      <div class="why"><div class="cols"><div><h3>Why I chose it</h3><ul><li>In an aircraft engine the <b>oil is cooled by the cold fuel</b>. The cooler must be small, light and leak-proof: oil and fuel must <b>never mix</b>.</li><li>Gyroid TPMS cores suit <b>metal 3D printing</b>: one continuous wall makes two separate channel networks with a large surface area.</li><li>It brings together design, simulation and build preparation, the core work of a <b>metal AM engineer</b>.</li></ul>
+      <div class="gap"><b>What is missing:</b> most gyroid coolers use one cell size and stop at the CAD. Few check printability, make a real build file, and test the textbook heat-transfer numbers in 3D.</div></div>
+      <div><h3>What this project shows</h3><ul><li>A <b>graded</b> gyroid: big cells at the manifold ends, small cells in the middle.</li><li><b>DfAM</b>: no internal supports, 45° ceilings, powder removal, and a <b>40 µm CLI build file</b> with no STL.</li><li><b>Thermal check</b> in MATLAB and Abaqus, which found a 12% area error and the design fix.</li></ul></div></div>
+      <p class="src">Gyroid correlations: Reynolds et al., IJHMT (2023); Iyer et al., Applied Thermal Engineering 209 (2022).</p></div></div></section>
+    <section class="slide"><div class="ptitle">Project 1 · nTop · MATLAB · Abaqus · Metal 3D printing</div>
+      <h2 class="stitle">What and how</h2><div class="sbody">
+      <div class="cols"><div><h3>What?</h3><ul><li>Cool <b>0.12 kg/s of oil</b> from 150 °C with <b>0.10 kg/s of Jet A</b> at 40 °C.</li><li>Heat duty <b>≥ 9 kW</b>, with oil Δp ≤ 15 kPa and fuel Δp ≤ 25 kPa.</li><li>0.5 mm Inconel 625 wall, printable by <b>L-PBF</b>.</li></ul></div>
+      <div><h3>How?</h3><ul><li><b>MATLAB</b>: 1-D model to size the core (35 × 35 × 58 mm).</li><li><b>nTop</b>: graded gyroid, manifolds and fluid seals, all implicit.</li><li><b>nTop</b>: DfAM checks and a mesh-free 40 µm CLI build file.</li><li><b>Abaqus</b>: heat transfer through the gyroid wall and the whole cooler.</li></ul></div></div></div></section>
+    <section class="slide"><div class="ptitle">Project 1 · nTop · MATLAB · Abaqus · Metal 3D printing</div>
+      <h2 class="stitle">Result 1 · Sizing in MATLAB</h2><div class="sbody">
+      <div class="split"><figure class="pic "><img src="hx-sizing.jpg" data-full="hx-sizing.jpg" alt="MATLAB sizing plots"></figure><div><ul><li>1-D counterflow model with <b>local oil and fuel properties</b> in every segment.</li><li>Swept cell size <b>3.5–8 mm</b> and core length <b>30–100 mm</b> against heat duty, pressure drop and the <b>1.2 mm channel limit</b> for powder removal.</li><li>Result: core <b>35 × 35 × 58 mm</b>, cells graded <b>6 → 3.5 → 6 mm</b>.</li></ul></div></div></div></section>
+    <section class="slide"><div class="ptitle">Project 1 · nTop · MATLAB · Abaqus · Metal 3D printing</div>
+      <h2 class="stitle">Result 2 · Graded gyroid core in nTop</h2><div class="sbody">
+      <div class="media two"><figure class="pic "><img src="hx-section.jpg" data-full="hx-section.jpg" alt="Cross-section with oil channels red and fuel channels blue"></figure><figure class="pic "><img src="hx-twofluid.jpg" data-full="hx-twofluid.jpg" alt="Two-fluid gyroid core with oil and fuel channels"></figure></div><p class="note">One continuous implicit field, graded by remapping the flow coordinate. <b style="color:#c0392b">Red</b> = oil, <b style="color:#1f5fa8">blue</b> = fuel, separated by a <b>0.5 mm wall</b>. Solid fraction <b>44.6%</b>, the same as theory. Core mass <b>266 g</b>; grading adds almost no weight.</p></div></section>
+    <section class="slide"><div class="ptitle">Project 1 · nTop · MATLAB · Abaqus · Metal 3D printing</div>
+      <h2 class="stitle">Result 3 · Manifolds and fluid separation</h2><div class="sbody">
+      <div class="split"><figure class="pic "><img src="hx-manifolds.jpg" data-full="hx-manifolds.jpg" alt="Section through the cooler showing manifolds and ports"></figure><div><ul><li><b>Counterflow</b>: oil enters at the end faces, fuel through side windows.</li><li><b>Fuel seal</b> = fuel channels ∩ end slabs, and <b>oil seal</b> = oil channels ∩ side slabs, so each fluid reaches only its own plenum.</li><li>Housing 38 × 38 × 81 mm with a 1.5 mm wall. Ports: oil Ø10 mm, fuel Ø6 mm.</li></ul></div></div></div></section>
+    <section class="slide"><div class="ptitle">Project 1 · nTop · MATLAB · Abaqus · Metal 3D printing</div>
+      <h2 class="stitle">Result 4 · Design for metal 3D printing</h2><div class="sbody">
+      <div class="split"><figure class="pic "><img src="hx-fills.jpg" data-full="hx-fills.jpg" alt="Section showing 45 degree V-fills under plenum ceilings"></figure><div><ul><li>Flat plenum ceilings would sag, and supports inside a closed manifold cannot be removed. <b>45° V-fills</b> make them self-supporting.</li><li>Final part <b>518 g</b>, powder exits through <b>4 open ports</b>, <b>no internal supports</b>.</li><li>The full STL crashed the PC, so the part was <b>sliced straight from the implicit model</b>: <b>1,424 layers × 40 µm</b> CLI file, volume within <b>0.15%</b> of CAD.</li></ul></div></div></div></section>
+    <section class="slide"><div class="ptitle">Project 1 · nTop · MATLAB · Abaqus · Metal 3D printing</div>
+      <h2 class="stitle">Result 5 · Thermal performance in MATLAB</h2><div class="sbody">
+      <div class="split"><figure class="pic "><img src="hx-thermal1d.jpg" data-full="hx-thermal1d.jpg" alt="MATLAB thermal performance figure"></figure><div><div class="bars">
+      <div class="brow"><span>Graded</span><div class="track2"><i style="width:93.6%"></i></div><b>9.41 kW</b></div>
+      <div class="brow"><span>Uniform 3.5</span><div class="track2"><i style="width:100%"></i></div><b>10.05 kW</b></div>
+      <div class="brow"><span>Uniform 6</span><div class="track2"><i style="width:50.5%"></i></div><b>5.08 kW</b></div></div>
+      <ul><li>Graded core meets every requirement: oil Δp <b>8.6 kPa</b>, fuel Δp <b>3.8 kPa</b>.</li><li>Against uniform 3.5 mm cells: <b>−6.3% heat</b> for <b>−16.5% oil pressure drop</b>.</li></ul></div></div></div></section>
+    <section class="slide"><div class="ptitle">Project 1 · nTop · MATLAB · Abaqus · Metal 3D printing</div>
+      <h2 class="stitle">Result 6 · Heat through the gyroid wall (Abaqus)</h2><div class="sbody">
+      <div class="media two"><figure class="pic "><img src="hx-cellT.jpg" data-full="hx-cellT.jpg" alt="Abaqus temperature in a gyroid cell"></figure><figure class="pic "><img src="hx-cellHFL.jpg" data-full="hx-cellHFL.jpg" alt="Abaqus heat flux vectors in the gyroid wall"></figure></div><p class="note">1/8 of a gyroid cell, meshed in nTop (532 nodes, under the 1,000-node Learning Edition limit). Wall temperatures match the 1-D model within <b>1 °C</b>. But the real wetted area is <b>12% lower</b>, so the core was lengthened from <b>58 to 64 mm</b>, giving <b>9.22 kW</b>. Highest fuel-side wall temperature: <b>98.7 °C</b>, so no fuel coking.</p></div></section>
+    <section class="slide"><div class="ptitle">Project 1 · nTop · MATLAB · Abaqus · Metal 3D printing</div>
+      <h2 class="stitle">Result 7 · Whole-cooler temperature and heat flow</h2><div class="sbody">
+      <div class="media two"><figure class="pic "><img src="hx-coolerT.jpg" data-full="hx-coolerT.jpg" alt="Abaqus whole-cooler temperature map"></figure><figure class="pic "><img src="hx-coolerHFL.jpg" data-full="hx-coolerHFL.jpg" alt="Abaqus mid-plane section temperature with heat flux"></figure></div><p class="note">Housing <b>41–148 °C</b>, following the counterflow gradient. Heat leaking through the housing is only <b>0.5%</b> of the duty. Peak heat flux of about <b>89 kW/m²</b> at the fuel-outlet pad, the place to check for thermal stress. <b>Next:</b> fluid CFD of the gyroid on a GPU machine.</p></div></section>
+    <section class="slide"><div class="ptitle">Project 1 · nTop · MATLAB · Abaqus · Metal 3D printing</div>
+      <h2 class="stitle">Key results</h2><div class="sbody"><div class="facts"><div><span>Heat duty</span><strong>9.22 kW</strong></div><div><span>Part mass (IN625)</span><strong>518 g</strong></div><div><span>Oil / fuel Δp</span><strong>8.6 / 3.8 kPa</strong></div><div><span>Build file</span><strong>40 µm CLI</strong></div></div><div class="end"><a href="bracket.html">Next: Project 2 →</a><a href="index.html">All projects</a><a href="index.html#contact">Contact me</a></div></div></section>
+  </div>
+  <button class="arrow prev" aria-label="Previous slide">‹</button>
+  <button class="arrow next" aria-label="Next slide">›</button>
+  <div class="foot"><div class="dots"></div><span class="count"></span></div>
+</main>
+<div class="lb" id="lb"><img alt=""></div>
+<script src="deck.js"></script>
+</body></html>
